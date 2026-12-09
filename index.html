@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leading Civil Solutions | Graduate Civil Engineer Self-Assessment</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#202020;--muted:#555f70;--blue:#5a7cff;--pale:#f3f9ff;--line:#b9e6fe;--body-size:16px;--heading-size:20px;--title-size:26px}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fefefe 0%,#e6f3ff 100%);color:var(--ink);font:400 var(--body-size)/1.6 'Quicksand',Arial,sans-serif}main{max-width:960px;margin:0 auto;padding:30px 24px 50px}button,input,textarea{font:inherit}h1,h2,h3,strong,legend,.field-label{font-weight:600}.brand,.intro,.counts,.toast,.scope p,.instructions,.version,.tool,.choice,.scale,.rating-choice,.comment-label,.field-label,.submit,.form-status{font-size:var(--body-size)}.brand{text-align:center;color:var(--blue);margin-bottom:8px}h1{font-size:var(--title-size);line-height:1.35;text-align:center;margin:0 0 18px}h2,h3{font-size:var(--heading-size);line-height:1.4;margin:0;color:var(--blue)}p{margin:0 0 14px}.muted{color:var(--muted)}.intro{text-align:center;margin-bottom:20px}.versions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.version{border:2px solid var(--line);border-radius:12px;padding:12px 10px;background:white;text-align:center;font-weight:600;cursor:pointer;color:var(--ink);min-height:70px}.version[aria-pressed=true]{border-color:var(--blue);background:#eef3ff;color:#3559cb}.version:hover{border-color:var(--blue)}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9db1ff;outline-offset:3px}.heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:24px 0 18px}.tools{display:flex;gap:8px;flex-wrap:wrap}.tool{border:1px solid #b6c8e2;background:white;border-radius:10px;padding:8px 12px;color:var(--ink);cursor:pointer;white-space:nowrap}.counts{color:var(--muted);margin-top:6px}.section,.scope,.details{background:white;border:2px solid var(--line);border-radius:20px;padding:24px;margin:20px 0;box-shadow:0 6px 12px rgba(0,0,0,.07)}.details h3{margin-bottom:18px}.details-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field-label{display:block;margin-bottom:6px}.details input,textarea{width:100%;border:2px solid #c4c4c4;border-radius:12px;padding:10px 12px;background:var(--pale);color:var(--ink);line-height:1.6}.details input{min-height:46px}textarea{min-height:92px;resize:vertical}input:focus,textarea:focus{border-color:var(--blue)}textarea::placeholder,input::placeholder{color:#647087}.scope legend{font-size:var(--heading-size);font-weight:600;padding:0 8px;color:var(--blue)}.choices{display:flex;gap:10px;flex-wrap:wrap}.choice{display:flex;gap:8px;align-items:center;border:1px solid #c4d9ec;border-radius:10px;padding:8px 12px;cursor:pointer}.choice input{accent-color:var(--blue);width:18px;height:18px}.scope p{margin:12px 0 0;color:var(--muted)}.instructions{border:2px solid var(--line);background:var(--pale);padding:20px 24px;border-radius:16px;margin-bottom:22px}.instructions p:last-child{margin-bottom:0}.scale{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.scale span{background:white;border:1px solid #cedaef;border-radius:8px;padding:5px 9px}.sectionhead{margin-bottom:18px;padding-bottom:10px;border-bottom:3px solid var(--blue)}.question{border:0;border-top:1px solid #e0e8f0;margin:0;padding:22px 0;min-width:0}.question:first-of-type{border-top:0}.question legend{font-size:var(--body-size);width:100%;float:left;padding:0;margin:0 0 12px;line-height:1.6;color:var(--ink)}.question legend+.rating-options,.question legend+.response-label{clear:both}.qno{font-weight:600;color:var(--blue);padding-right:5px}.rating-options{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}.rating-choice{display:flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #c4d9ec;border-radius:10px;background:var(--pale);cursor:pointer;min-height:44px}.rating-choice:has(input:checked){background:#e9eeff;border-color:var(--blue);color:#3559cb}.rating-choice input{accent-color:var(--blue);width:18px;height:18px;margin:0}.comment-label,.response-label{display:block;font-weight:600;margin:0 0 6px;font-size:var(--body-size)}.required-note{display:block;color:#9d3526;font-size:var(--body-size);margin:4px 0}.required-note[hidden]{display:none}.empty{padding:16px;background:#fff7e8;color:#705323;border:1px solid #eadab5;border-radius:10px}.submit{display:block;margin:24px auto 8px;padding:13px 24px;border:0;border-radius:30px;background:linear-gradient(45deg,#5a7cff,#3d5bcc);color:white;font-weight:600;cursor:pointer}.submit:hover{background:linear-gradient(45deg,#4364e8,#2c3ab7)}.toast,.form-status{color:#3559cb;margin-top:8px}.form-status{color:#9d3526;text-align:center}.print-answer{display:none}
+@media(max-width:700px){main{padding:22px 16px 40px}.versions{grid-template-columns:repeat(2,1fr)}.heading{display:block}.tools{margin-top:14px}.section,.details,.scope{padding:18px}.details-grid{grid-template-columns:1fr}.choices{display:grid;grid-template-columns:1fr}.scale{gap:6px}.rating-options{gap:8px}.rating-choice{padding:8px 10px}}
+@media print{body{background:white;color:#000;font-size:11pt}main{max-width:none;padding:0}.versions,.tools,.intro,.scope,.toast,.submit,.form-status{display:none}h1{font-size:16pt}h2,h3{font-size:13pt}.brand,.counts,.instructions,.scale,.rating-choice,.field-label,.comment-label,.response-label,.question legend{font-size:11pt}.heading{margin:10px 0}.section,.details{border:1px solid #ccc;border-radius:0;box-shadow:none;padding:14px;margin:14px 0}.instructions{background:none;border:1px solid #ccc;padding:12px}.scale span{border:0;padding:0;margin-right:8px}.sectionhead{break-after:avoid;border-bottom:1px solid #777;margin-bottom:8px}.question{break-inside:avoid;padding:14px 0}.rating-options{gap:12px;margin-bottom:8px}.rating-choice{border:0;background:none;padding:0}.question textarea{display:none}.print-answer{display:block;white-space:pre-wrap;overflow-wrap:anywhere;border-bottom:1px solid #bbb;min-height:28px;margin-top:6px}.details input{border:0;border-bottom:1px solid #aaa;background:none;padding:4px 0;font-size:11pt}.required-note,.empty{display:none}}
+</style>
+</head>
+
+<body>
+<main>
+<div class="brand">Leading Civil Solutions</div>
+<h1>Graduate Civil Engineer self-assessment</h1>
+<p class="intro muted">Complete the questions about your performance during your first six months.</p>
+<div class="heading"><div><h2 id="versionTitle"></h2><div class="counts" id="counts" aria-live="polite"></div></div><div><div class="tools"><button type="button" class="tool" id="print">Print / save PDF</button><button type="button" class="tool" id="download">Download answers</button></div><div class="toast" id="toast" role="status"></div></div></div>
+<form id="assessmentForm" method="POST">
+<input type="hidden" name="assessment_version" id="assessment_version">
+<input type="hidden" name="assessment_summary" id="assessment_summary">
+<section class="details"><h3>Employee details</h3><div class="details-grid">
+<div><label class="field-label" for="employee_name">Full name *</label><input type="text" id="employee_name" name="employee_name" autocomplete="name" required></div>
+<div><label class="field-label" for="review_period">Review period *</label><input type="text" id="review_period" name="review_period" placeholder="For example: June–December 2026" required></div>
+<div><label class="field-label" for="employee_email">Email address (optional)</label><input type="email" id="employee_email" name="_replyto" autocomplete="email"></div>
+</div></section>
+<div class="instructions"><strong>Instructions</strong><p>Select one rating for each question in the rated sections. For each rating from 1 to 5, add a short comment explaining your rating, with an example where possible. You can also describe any training or support you need.</p><div class="scale"><span>1 · Unsatisfactory</span><span>2 · Needs Improvement</span><span>3 · Satisfactory</span><span>4 · Very Good</span><span>5 · Excellent</span><span>N/A · Not applicable</span></div><p>A comment is required for ratings 1–5. Select N/A for duties outside your role or not performed during this review period; comments are optional for N/A.</p></div>
+<div id="sections"></div>
+<!-- To enable online submissions, add the new assessment endpoint as the form action. -->
+<p id="formStatus" class="form-status" role="alert"></p>
+<button class="submit" type="submit" id="finish">Download completed assessment</button>
+</form>
+</main>
+<script>
+const assessmentTitle="Six-month performance self-assessment";
+const sections=[
+  {
+    "title": "Reliability and work management",
+    "open": false,
+    "items": [
+      [
+        "punctuality",
+        "How consistently do you start work on time and give adequate notice if you will be late or absent?",
+        "1"
+      ],
+      [
+        "priorities",
+        "How effectively do you prioritise your workload when several people need your assistance at the same time?",
+        "2"
+      ],
+      [
+        "follow_through",
+        "How consistently do you follow tasks through to completion within agreed timeframes?",
+        "3"
+      ],
+      [
+        "raise_delays",
+        "How consistently do you raise delays or unclear instructions early enough for someone to assist?",
+        "4"
+      ]
+    ]
+  },
+  {
+    "title": "Crew communication and scheduling",
+    "open": false,
+    "items": [
+      [
+        "crew_communication",
+        "How effectively do you communicate job details and requirements to the crew?",
+        "5"
+      ],
+      [
+        "simpro_timeliness",
+        "How consistently do you enter jobs into Simpro in time for the crew to plan their work?",
+        "6"
+      ],
+      [
+        "simpro_accuracy",
+        "How consistently do you check that job details in Simpro are accurate before confirming the booking?",
+        "7"
+      ],
+      [
+        "schedule_changes",
+        "How promptly do you update Simpro and notify the people affected when a schedule changes?",
+        "8"
+      ],
+      [
+        "booking_follow_up",
+        "How consistently do you follow up on bookings or changes that are still awaiting confirmation?",
+        "9"
+      ]
+    ]
+  },
+  {
+    "title": "CCTV job processing and Dropbox",
+    "open": false,
+    "items": [
+      [
+        "cctv_tracking",
+        "How consistently do you use the completed CCTV jobs list to track which jobs are awaiting operator handover, being processed or ready for final review?",
+        "10"
+      ],
+      [
+        "cctv_handover",
+        "How consistently do you verify that the handover includes the root folder (original job files), videos, reports and marked-up plan?",
+        "11"
+      ],
+      [
+        "cctv_consolidation",
+        "How effectively do you consolidate files from multiple operators into one complete job?",
+        "12"
+      ],
+      [
+        "cctv_corrections",
+        "How consistently do you identify missing files or errors and follow them through to resolution?",
+        "13"
+      ],
+      [
+        "cctv_upload",
+        "How consistently do you upload the complete job to Dropbox in an organised format that is ready for the final check before it is sent to the client?",
+        "14"
+      ]
+    ]
+  },
+  {
+    "title": "Engineering and project support",
+    "open": false,
+    "items": [
+      [
+        "engineering_drawings",
+        "How well do you interpret drawings, specifications and marked-up plans relevant to the work assigned to you?",
+        "15"
+      ],
+      [
+        "engineering_tasks",
+        "How accurately do you complete assigned engineering support tasks, such as checking quantities, recording progress or maintaining quality records?",
+        "16"
+      ],
+      [
+        "site_safety",
+        "How consistently do you follow applicable OH&S procedures when attending site?",
+        "17"
+      ],
+      [
+        "engineering_escalation",
+        "How consistently do you raise safety concerns, quality issues or discrepancies with the appropriate person when you identify them?",
+        "18"
+      ]
+    ]
+  },
+  {
+    "title": "Written responses",
+    "open": true,
+    "items": [
+      [
+        "strengths",
+        "What are your main strengths, and what contribution are you most proud of from your first six months?",
+        "19"
+      ],
+      [
+        "improvement",
+        "Which aspect of your performance would you most like to improve, and what support would help?",
+        "20"
+      ],
+      [
+        "cctv_improvement",
+        "What would you change to make CCTV job processing more efficient, particularly on larger jobs involving several operators? Outline what you would include in a flowchart and short procedure covering operator handover through to client delivery.",
+        "21"
+      ],
+      [
+        "degree_completion",
+        "When do you expect to complete your degree and receive confirmation of your results?",
+        "22"
+      ],
+      [
+        "career_direction",
+        "Where do you see yourself with Leading Civil Solutions over the next one to two years?",
+        "23"
+      ],
+      [
+        "development_goal",
+        "What engineering task would you like to take responsibility for over the next three months, and what guidance or site exposure would help you take it on?",
+        "24"
+      ]
+    ]
+  }
+];
+const answers={};
+const ratingNames={'1':'Unsatisfactory','2':'Needs Improvement','3':'Satisfactory','4':'Very Good','5':'Excellent','N/A':'Not applicable'};
+const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function captureAnswers(){
+ document.querySelectorAll('#sections .question').forEach(question=>{
+  const id=question.dataset.questionId;
+  if(question.dataset.kind==='open'){answers[id]={response:question.querySelector('textarea').value};}
+  else{answers[id]={rating:question.querySelector('input:checked')?.value||'',comment:question.querySelector('textarea').value};}
+ });
+}
+function updateProgress(){
+ const rated=sections.filter(section=>!section.open).flatMap(section=>section.items);
+ const completed=[...document.querySelectorAll('#sections .question')].filter(question=>question.dataset.kind==='rated'&&question.querySelector('input:checked')&&(question.querySelector('input:checked').value==='N/A'||question.querySelector('textarea').value.trim())).length;
+ document.getElementById('counts').textContent=`${completed} of ${rated.length} questions completed · ${sections.find(section=>section.open).items.length} written-response questions`;
+}
+function updateCommentRequirement(question){
+ const rating=question.querySelector('input:checked')?.value;
+ const textarea=question.querySelector('textarea');
+ const hasComment=Boolean(textarea.value.trim());
+ const needed=rating!=='N/A';
+ textarea.required=needed;
+ textarea.setCustomValidity(!needed||hasComment?'':'Please add a comment explaining your rating.');
+ const note=question.querySelector('.required-note');
+ note.textContent='Please add a short explanation or example to support your rating.';
+ note.hidden=!needed||hasComment||!rating;
+}
+function render(){
+ document.getElementById('versionTitle').textContent=assessmentTitle;
+ document.getElementById('assessment_version').value=assessmentTitle;
+ document.getElementById('sections').innerHTML=sections.map(section=>`<section class="section ${section.open?'open':''}"><div class="sectionhead"><h3>${esc(section.title)}</h3></div>${section.items.map(item=>{
+  const [id,text,reference]=item;const answer=answers[id]||{};
+  const question=`<legend><span class="qno">${esc(reference)}.</span>${esc(text)}</legend>`;
+  if(section.open)return `<fieldset class="question" data-kind="open" data-question-id="${id}">${question}<label class="response-label" for="${id}">Your response</label><textarea id="${id}" name="${id}" rows="3" placeholder="Enter your response...">${esc(answer.response)}</textarea><div class="print-answer">${esc(answer.response)}</div></fieldset>`;
+  const options=['1','2','3','4','5','N/A'].map(value=>`<label class="rating-choice" for="${id}_${value.replace('/','')}"><input type="radio" id="${id}_${value.replace('/','')}" name="${id}" value="${value}" aria-label="${value} ${ratingNames[value]}" ${answer.rating===value?'checked':''} required>${value}</label>`).join('');
+  return `<fieldset class="question" data-kind="rated" data-question-id="${id}" data-review-criterion="${esc(reference)}">${question}<div class="rating-options">${options}</div><label class="comment-label" for="${id}_comments">Comments or examples (required for ratings 1–5)</label><span class="required-note" hidden>Please add a comment explaining your rating.</span><textarea id="${id}_comments" name="${id}_comments" rows="3" ${answer.rating==='N/A'?'':'required'} placeholder="Explain your rating with a short reason or example. Optional for N/A...">${esc(answer.comment)}</textarea><div class="print-answer">${esc(answer.comment)}</div></fieldset>`;
+ }).join('')}</section>`).join('');
+ document.querySelectorAll('#sections .question').forEach(question=>{
+  const textarea=question.querySelector('textarea');
+  textarea.addEventListener('input',()=>{captureAnswers();question.querySelector('.print-answer').textContent=textarea.value;if(question.dataset.kind==='rated'){updateCommentRequirement(question);updateProgress();}});
+  if(question.dataset.kind==='rated'){updateCommentRequirement(question);question.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{captureAnswers();updateCommentRequirement(question);updateProgress();}));}
+ });
+ updateProgress();
+}
+function answerSummary(){
+ captureAnswers();
+ return ['LEADING CIVIL SOLUTIONS',assessmentTitle,`Name: ${document.getElementById('employee_name').value}`,`Review period: ${document.getElementById('review_period').value}`,`Email: ${document.getElementById('employee_email').value}`,'',...sections.flatMap((section)=>[`${section.title.toUpperCase()}`,...section.items.flatMap(item=>{const answer=answers[item[0]]||{};return [`${item[2]}. ${item[1]}`,section.open?`Response: ${answer.response||''}`:`Rating: ${answer.rating||'Not answered'}${answer.rating?' ('+ratingNames[answer.rating]+')':''}`,...(section.open?[]:[`Comments: ${answer.comment||''}`]),''];})])].join('\n');
+}
+document.getElementById('print').addEventListener('click',()=>window.print());
+function downloadAnswers(){
+ const url=URL.createObjectURL(new Blob([answerSummary()],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='Graduate Civil Engineer Self-Assessment.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);document.getElementById('toast').textContent='Your answers have been downloaded.';
+}
+document.getElementById('download').addEventListener('click',downloadAnswers);
+const form=document.getElementById('assessmentForm');
+if(form.getAttribute('action')){
+ document.getElementById('finish').textContent='Submit self-assessment';
+}
+form.addEventListener('submit',event=>{
+ if(!form.getAttribute('action')){
+  event.preventDefault();
+  downloadAnswers();
+  document.getElementById('formStatus').textContent='Your completed assessment has been downloaded.';
+  return;
+ }
+ document.getElementById('assessment_summary').value=answerSummary();
+});
+render();
+</script>
+</body>
+</html>
