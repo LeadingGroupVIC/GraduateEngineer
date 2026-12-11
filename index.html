@@ -38,116 +38,86 @@
 const assessmentTitle="Six-month performance self-assessment";
 const sections=[
   {
-    "title": "Reliability and work management",
+    "title": "A. Scheduling and project coordination",
     "open": false,
     "items": [
       [
-        "punctuality",
-        "How consistently do you start work on time and give adequate notice if you will be late or absent?",
+        "question_1",
+        "How effectively do you keep schedules and job information accurate and up to date so the crew has what they need?",
         "1"
       ],
       [
-        "priorities",
-        "How effectively do you prioritise your workload when several people need your assistance at the same time?",
+        "question_2",
+        "How well do you recognise when a change to one job could affect other crews, bookings or stages of a project?",
         "2"
-      ],
+      ]
+    ]
+  },
+  {
+    "title": "B. Administration, quality and attention to detail",
+    "open": false,
+    "items": [
       [
-        "follow_through",
-        "How consistently do you follow tasks through to completion within agreed timeframes?",
+        "question_3",
+        "How consistently do you produce accurate reports, records and other documents that require minimal rework?",
         "3"
       ],
       [
-        "raise_delays",
-        "How consistently do you raise delays or unclear instructions early enough for someone to assist?",
+        "question_4",
+        "How effectively do you bring together CCTV files from operators, resolve any gaps and prepare the complete job for final review?",
         "4"
+      ],
+      [
+        "question_5",
+        "How consistently do you follow the company procedures and quality requirements that apply to your work?",
+        "5"
       ]
     ]
   },
   {
-    "title": "Crew communication and scheduling",
+    "title": "C. Communication and teamwork",
     "open": false,
     "items": [
       [
-        "crew_communication",
-        "How effectively do you communicate job details and requirements to the crew?",
-        "5"
-      ],
-      [
-        "simpro_timeliness",
-        "How consistently do you enter jobs into Simpro in time for the crew to plan their work?",
+        "question_6",
+        "How effectively do you work with the crew, engineers and office staff to resolve issues that require input from more than one person?",
         "6"
       ],
       [
-        "simpro_accuracy",
-        "How consistently do you check that job details in Simpro are accurate before confirming the booking?",
+        "question_7",
+        "How consistently do you follow through on agreed actions and flag anything that could affect a deadline?",
         "7"
       ],
       [
-        "schedule_changes",
-        "How promptly do you update Simpro and notify the people affected when a schedule changes?",
+        "question_8",
+        "How well do you recognise when you need technical guidance or approval before proceeding?",
         "8"
-      ],
-      [
-        "booking_follow_up",
-        "How consistently do you follow up on bookings or changes that are still awaiting confirmation?",
-        "9"
       ]
     ]
   },
   {
-    "title": "CCTV job processing and Dropbox",
+    "title": "D. Engineering capability and initiative",
     "open": false,
     "items": [
       [
-        "cctv_tracking",
-        "How consistently do you use the completed CCTV jobs list to track which jobs are awaiting operator handover, being processed or ready for final review?",
+        "question_9",
+        "How effectively do you use drawings, marked-up plans or scopes of work to understand what a job requires?",
+        "9"
+      ],
+      [
+        "question_10",
+        "How accurately do you prepare or check information used for project delivery or costing, such as quantities, inspection records or dockets?",
         "10"
       ],
       [
-        "cctv_handover",
-        "How consistently do you verify that the handover includes the root folder (original job files), videos, reports and marked-up plan?",
+        "question_11",
+        "How actively do you seek to understand the reasoning behind engineering decisions or work methods on the projects you support?",
         "11"
       ],
       [
-        "cctv_consolidation",
-        "How effectively do you consolidate files from multiple operators into one complete job?",
+        "question_12",
+        "How effectively have you applied feedback or worked something you learnt on a project into the way you do your job?",
         "12"
-      ],
-      [
-        "cctv_corrections",
-        "How consistently do you identify missing files or errors and follow them through to resolution?",
-        "13"
-      ],
-      [
-        "cctv_upload",
-        "How consistently do you upload the complete job to Dropbox in an organised format that is ready for the final check before it is sent to the client?",
-        "14"
-      ]
-    ]
-  },
-  {
-    "title": "Engineering and project support",
-    "open": false,
-    "items": [
-      [
-        "engineering_drawings",
-        "How well do you interpret drawings, specifications and marked-up plans relevant to the work assigned to you?",
-        "15"
-      ],
-      [
-        "engineering_tasks",
-        "How accurately do you complete assigned engineering support tasks, such as checking quantities, recording progress or maintaining quality records?",
-        "16"
-      ],
-      [
-        "site_safety",
-        "How consistently do you follow applicable OH&S procedures when attending site?",
-        "17"
-      ],
-      [
-        "engineering_escalation",
-        "How consistently do you raise safety concerns, quality issues or discrepancies with the appropriate person when you identify them?",
-        "18"
       ]
     ]
   },
@@ -156,34 +126,34 @@ const sections=[
     "open": true,
     "items": [
       [
-        "strengths",
-        "What are your main strengths, and what contribution are you most proud of from your first six months?",
-        "19"
+        "question_13",
+        "What is one example of your work saving the team time, preventing a delay or helping a job run smoothly?",
+        "13"
       ],
       [
-        "improvement",
-        "Which aspect of your performance would you most like to improve, and what support would help?",
-        "20"
+        "question_14",
+        "What have you learnt about how our civil projects are planned and delivered? Give an example of how that understanding has helped you in your work.",
+        "14"
       ],
       [
-        "cctv_improvement",
-        "What would you change to make CCTV job processing more efficient, particularly on larger jobs involving several operators? Outline what you would include in a flowchart and short procedure covering operator handover through to client delivery.",
-        "21"
+        "question_15",
+        "Which system or process can you now manage more independently than when you started?",
+        "15"
       ],
       [
-        "degree_completion",
-        "When do you expect to complete your degree and receive confirmation of your results?",
-        "22"
+        "question_16",
+        "What recurring task could be made more efficient, and what would you change about how it’s done?",
+        "16"
       ],
       [
-        "career_direction",
-        "Where do you see yourself with Leading Civil Solutions over the next one to two years?",
-        "23"
+        "question_17",
+        "Which specific technical task do you feel ready to assist with under supervision, such as a site inspection, quantity check or drawing review?",
+        "17"
       ],
       [
-        "development_goal",
-        "What engineering task would you like to take responsibility for over the next three months, and what guidance or site exposure would help you take it on?",
-        "24"
+        "question_18",
+        "What mentoring, site exposure or changes to your workload would help you build that experience over the next six months?",
+        "18"
       ]
     ]
   }
